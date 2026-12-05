@@ -1,9 +1,9 @@
 # 04 — Tool matrix
 
 What each assistant reads, what `anycrew init` / `sync` writes for it, and how far it has been
-verified. Formats were checked against each vendor's documentation on 2026-10-29; **verified** means
-exercised in that assistant with the generated files, **documented** means the format matches the
-vendor docs but has not been exercised yet.
+verified. The tables are anycrew's own summary of each assistant's file formats as of 2026-10-29;
+**verified** means exercised in that assistant with the generated files, **documented** means the
+generated files follow the assistant's published format but have not been exercised yet.
 
 ## Universal layer (written for every project)
 

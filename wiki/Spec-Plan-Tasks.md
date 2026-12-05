@@ -9,8 +9,8 @@ three questions in order:
 | `plan.md` | How? | spec-writer (with the architect) | slices, files per step with real paths, contract and data changes, dependencies with versions, constitution check, risks |
 | `tasks.md` | In what steps? | spec-writer | ordered checklist `TNNN-nn`, each naming files and ACs, **TDD** markers, a final status-update task |
 
-The layout follows spec-kit's conventions; the folder lives under `docs/` so all documents sit
-together.
+The three files and their layout are anycrew's own; the folder lives under `docs/` so all
+documents sit together.
 
 ## Slices
 

@@ -237,7 +237,6 @@ next to the crew.
 | [docs/02-agents.md](docs/02-agents.md) | the roster and how to customise it |
 | [docs/03-model-tiers.md](docs/03-model-tiers.md) | tiers and the mapping per assistant |
 | [docs/04-tool-matrix.md](docs/04-tool-matrix.md) | what each assistant reads, install, verification status |
-| [docs/05-landscape.md](docs/05-landscape.md) | comparison with BMAD, superpowers, spec-kit, wshobson/agents and others |
 | [docs/06-project-layout.md](docs/06-project-layout.md) | the docs skeleton and the spec loop in a project |
 | [docs/07-presets.md](docs/07-presets.md) | stack presets and writing your own |
 | [docs/08-roadmap.md](docs/08-roadmap.md) | what is next |
