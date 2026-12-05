@@ -49,10 +49,12 @@ the plugin, with `model: inherit`.
 ## Customising
 
 - **Exclude an agent** in a project: `.anycrew/config.json` → `agents.exclude: ["designer"]`, then
-  `anycrew sync`.
+  `anycrew sync`. `sync` does not delete the files it generated for that agent earlier; delete
+  them by hand until `anycrew upgrade` ([roadmap](08-roadmap.md)) does it.
 - **Change an agent's model** in a project: edit the generated file and remove the
-  `anycrew:generated` marker; `sync` will leave it alone and report it. Or override the tier
-  mapping for the whole project under `models`.
+  `anycrew:generated` marker; `sync` will leave it alone and report it, and the file gets no
+  further pack updates. Editing it with the marker kept does not work: the next `sync` replaces
+  the edit. Or override the tier mapping for the whole project under `models`.
 - **Add a project agent**: write it in the assistant's native folder (`.claude/agents/`,
   `.agents/agents/`, …) without the marker. It coexists with the crew.
 - **Change the crew itself**: edit `agents/*.md` in a fork, run `npm test`, and install your fork.

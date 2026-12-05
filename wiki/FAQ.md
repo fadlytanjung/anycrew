@@ -30,7 +30,9 @@ the role needs; the mapping says what you are willing to pay.
 
 **How do I update the crew in a project?**
 Upgrade the package and run `anycrew sync`. Generated files are rewritten; your edits to
-unmarked files are kept and reported.
+unmarked files are kept and reported. Edits inside a file that still has the marker are replaced,
+and the files of an agent or skill you exclude stay behind. `anycrew upgrade`, next on the
+roadmap, will merge your edits with the new pack instead.
 
 **Does it send any data anywhere?**
 No. anycrew is files and a local CLI. The assistants you run it in have their own policies.

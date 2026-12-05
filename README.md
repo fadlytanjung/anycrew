@@ -220,6 +220,13 @@ your-project/
 Generated files carry an `anycrew:generated` marker; `sync` rewrites only those and reports the
 rest. `AGENTS.md` and everything under `docs/` are created once and then belong to you.
 
+**Known limitation** (fixed by `anycrew upgrade`, next on the [roadmap](docs/08-roadmap.md)):
+ownership is decided per file. If you edit a generated file and keep the marker, the next `sync`
+replaces your edit without asking; if you remove the marker, the file is yours and gets no further
+updates. `sync` also leaves behind the files of an agent or skill you exclude, and the hook entries
+after you turn the hook off. To customise an agent today, remove its marker or add your own agent
+next to the crew.
+
 ## Documentation and wiki
 
 | Where | What |
@@ -244,7 +251,8 @@ The `wiki/` folder is published to the GitHub wiki on every push to `main`.
 is a crew that helps you build your product inside your coding assistant.
 
 **Will it overwrite my CLAUDE.md, rules or agents?** No. `init` never touches `AGENTS.md`, `docs/`
-or any file without the `anycrew:generated` marker; it reports them instead.
+or any file without the `anycrew:generated` marker; it reports them instead. It does replace your
+edits inside a file that still has the marker: see the known limitation above.
 
 **Do I have to use the whole method?** No. Each skill works alone; the gates and IDs pay off most
 when the loop is used end to end.
@@ -255,9 +263,11 @@ More in the [wiki FAQ](wiki/FAQ.md).
 
 ## Roadmap
 
-0.2: exercise Codex, Cursor, OpenCode and Copilot outputs for real; eval cases per agent; a shared
-MCP server list; Gemini CLI extension. 0.3: Windsurf/Devin, Cline, Kiro, Amp, Augment; `upgrade`;
-an example project built end to end. Full list: [docs/08-roadmap.md](docs/08-roadmap.md).
+Next (0.4): `anycrew upgrade`, a three-way merge of what anycrew last wrote, what is on disk and
+the new output, so your edits to generated files survive pack updates; `sync` uses the same engine.
+Later: a declarative target spec, a shared MCP server list, more assistants (Gemini CLI,
+Windsurf/Devin, Cline, Kiro, Amp, Augment) and verified outputs for Codex, Cursor, OpenCode and
+Copilot. Full list: [docs/08-roadmap.md](docs/08-roadmap.md).
 
 ## Releases
 
