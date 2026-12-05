@@ -1,8 +1,9 @@
 # 01 — Method
 
-anycrew's method is spec-driven development with a human at every gate. It was distilled from
-several shipped products built this way and generalised; the templates in `templates/docs/` are the
-documents those products kept.
+anycrew's method is spec-driven development with a human at every gate. It is the author's own way
+of working, written down as a method. The templates in `templates/docs/` are generic skeletons
+written for anycrew, with placeholders such as `{{project}}`; they contain no content from any
+product, employer or client.
 
 ## Phases, artifacts, gates
 

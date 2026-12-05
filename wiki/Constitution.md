@@ -4,9 +4,8 @@
 principles for a product. Every spec, plan, task and pull request is checked against it. Changing a
 principle requires a team decision recorded as an [ADR](Architecture-Decision-Record.md).
 
-The idea is borrowed from spec-kit's constitution and from how shipped products ended up writing
-one anyway: a page that answers "what do we never do here?" so that agents and people do not
-relitigate it in every review.
+spec-kit has a similar idea. anycrew's version is its own: a page that answers "what do we never
+do here?" so that agents and people do not relitigate it in every review.
 
 ## What goes in
 
@@ -29,9 +28,10 @@ changes against it, not only against their own spec.
 
 ## Example
 
-Kredibel's P2, "Numbers come from code; words come from models", meant that a model may read an
-invoice and explain a risk level but never compute a total or decide a match. Every design review
-asked "does this node compute or explain?" and the answer was decided in seconds.
+A product that reads invoices with a model might adopt "Numbers come from code; words come from
+models": a model may read an invoice and explain a risk level, but never compute a total or decide
+a match. Every design review then asks "does this step compute or explain?", and the answer takes
+seconds.
 
 ## Related
 

@@ -11,7 +11,7 @@ model for everything, from "list the files that mention X" to "design the data m
 ## What anycrew is
 
 A **crew**: sixteen specialist agents with one method, installed into any assistant from one source.
-The method is spec-driven development as practised on real products: a decision document, a PRD with
+The method is spec-driven development from idea to release: a decision document, a PRD with
 requirement IDs, an architecture with ADRs, feature specs with acceptance criteria, test-first tasks,
 reviews with evidence, a security pass, a deploy checklist, and a status page that is true.
 
