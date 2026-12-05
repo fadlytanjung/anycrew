@@ -12,9 +12,11 @@ ships the catalogues and the two skills that apply them.
 | `crew-patterns/references/design-patterns.md` | creational, structural, behavioural (the classic catalogue), plus enterprise and domain patterns (repository, value object, ports and adapters, composition root, policy as configuration, suggest-then-accept, idempotent handler, outbox, saga, …), each with the problem, when to reach for it and when to avoid it |
 | `crew-refactor/references/code-smells.md` | bloaters, OO abusers, change preventers, dispensables, couplers, and backend/LLM-specific smells (impure domain, float money, non-idempotent handler, prompt in code, model decides truth), each with the refactoring that cures it, and the safe-refactor loop |
 
-The catalogues are written in anycrew's own words from well-known sources (the Gang of Four
-catalogue, Fowler's refactoring and enterprise patterns, hexagonal and clean architecture, the
-refactoring.guru taxonomy of smells); they are summaries for choosing, not tutorials.
+The catalogues are original anycrew writing under the repository's MIT licence: short tables for
+choosing, not tutorials. They reproduce no text, tables, diagrams or code examples from any book or
+website. The names of the styles, patterns and smells, and the usual grouping of smells, are the
+field's common vocabulary; the descriptions, the "choose when / avoid when" guidance and the
+backend and LLM-specific entries are anycrew's own.
 
 ## The first decision happens at init
 

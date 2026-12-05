@@ -1,7 +1,9 @@
 # 05 — Landscape
 
 Checked on 2026-10-29 (stars and activity from the GitHub API that day). This page exists so that
-we are honest about what already exists and what anycrew adds.
+we are honest about what already exists and what anycrew adds. It describes these projects in
+anycrew's own words from public facts on that date; anycrew contains no code, text or files from
+any of them.
 
 ## The field
 
@@ -19,14 +21,17 @@ we are honest about what already exists and what anycrew adds.
 | **ruler**, **rulesync** | distribution layers for rules, skills, subagents, MCP across 28+ tools | — | pass-through | not methods |
 | **Kiro** (AWS) | proprietary IDE with specs, steering, hooks, agents | Kiro only | per-agent model ID | locked in |
 
-## What anycrew takes from them
+## Ideas anycrew shares with them
 
-- From superpowers and Compound Engineering: skills as the portable unit, brainstorming before
+These are ideas, credited where anycrew met them first; anycrew's implementation, templates and
+wording are its own.
+
+- Like superpowers and Compound Engineering: skills as the portable unit, brainstorming before
   planning, a learning/record step at the end.
-- From spec-kit and Kiro: the constitution and the spec → plan → tasks artefacts.
-- From wshobson/agents and oh-my-claudecode: per-agent model selection, generated per harness.
-- From ruler and rulesync: the idea of one source and native outputs (anycrew ships its own small
-  generator because its inputs are narrower: one crew, one method).
+- Like spec-kit and Kiro: a constitution and the spec → plan → tasks artefacts.
+- Like wshobson/agents and oh-my-claudecode: per-agent model selection, generated per harness.
+- Like ruler and rulesync: one source and native outputs (anycrew has its own small generator
+  because its inputs are narrower: one crew, one method).
 
 ## What anycrew adds
 

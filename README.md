@@ -284,12 +284,15 @@ hand-written files). See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECUR
 
 ## Acknowledgements
 
-anycrew stands on the work of others: the spec loop and constitution from
-[spec-kit](https://github.com/github/spec-kit) and Kiro; brainstorm-first skills from
-[superpowers](https://github.com/obra/superpowers) and Compound Engineering; per-agent model
-selection from [wshobson/agents](https://github.com/wshobson/agents) and oh-my-claudecode; the
-open formats [AGENTS.md](https://agents.md), [Agent Skills](https://agentskills.io) and
-[Agent Plugins](https://agent-plugins.org); and the ADR format from Michael Nygard.
+anycrew's code, agents, skills, rules and templates are original work under the MIT licence; it
+contains no code, text or files from other projects. It credits the ideas it shares with others:
+a spec loop and constitution, as in [spec-kit](https://github.com/github/spec-kit) and Kiro;
+brainstorm-first skills, as in [superpowers](https://github.com/obra/superpowers) and Compound
+Engineering; per-agent model selection, as in [wshobson/agents](https://github.com/wshobson/agents)
+and oh-my-claudecode; and recording decisions as ADRs, a practice Michael Nygard described in 2011.
+The files it generates follow the open formats [AGENTS.md](https://agents.md),
+[Agent Skills](https://agentskills.io) and [Agent Plugins](https://agent-plugins.org), which are
+public specifications for any tool to implement.
 
 ## Licence
 

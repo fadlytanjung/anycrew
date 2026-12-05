@@ -5,8 +5,9 @@ reverse: the context that forced it, the options considered with their costs, th
 consequences (good and bad), and how to revisit it. ADRs are numbered (`ADR-NNN`), never edited
 after acceptance except to mark them superseded, and kept in `docs/adr/`.
 
-The format comes from Michael Nygard's 2011 note "Documenting Architecture Decisions"; anycrew adds
-an explicit options table and a "how to revisit" section.
+Recording decisions this way is a practice Michael Nygard described in 2011 ("Documenting
+Architecture Decisions"). anycrew's template is its own, with an explicit options table and a "how
+to revisit" section.
 
 ## When to write one
 
